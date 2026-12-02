@@ -4,6 +4,15 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 ## [Unreleased]
 
+## [1.2.4] - 2026-12-02
+
+### Security
+
+- Raise the enforced minimums for OpenTelemetry API to 1.45.2, dnspython to
+  2.9.2 and joserfc to 1.7.6. These releases address CVE-2026-126360,
+  CVE-2026-128089 and CVE-2026-119284; explicit package metadata prevents an
+  upgrade from retaining vulnerable transitive versions.
+
 ## [1.2.3] - 2026-10-27
 
 ### Security
@@ -152,7 +161,8 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 - Docker, Scaleway, provider, privacy, security, Plaud, and ChatGPT/Drive documentation;
 - unit, provider contract, security, and MCP transport tests plus release CI.
 
-[Unreleased]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.3...HEAD
+[Unreleased]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.4...HEAD
+[1.2.4]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.3...v1.2.4
 [1.2.3]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.1.0...v1.2.1
