@@ -4,6 +4,11 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 ## [Unreleased]
 
+### Fixed
+
+- Split the Pages artifact build and deployment into separate jobs so GitHub can
+  discover the uploaded site reliably before deployment starts.
+
 ## [1.2.5] - 2026-12-15
 
 ### Security
