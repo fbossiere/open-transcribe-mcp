@@ -4,6 +4,19 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 ## [Unreleased]
 
+## [1.2.5] - 2026-12-15
+
+### Security
+
+- Require filelock 4.6.1 or newer so package upgrades cannot retain a vulnerable
+  Unix lock implementation. Refresh the lock to include the upstream security fix
+  and its follow-up correctness fixes.
+
+### Changed
+
+- Raise the supported FastMCP baseline to 4.2.9 and refresh its locked transitive
+  dependencies without changing the public MCP tool contract.
+
 ## [1.2.4] - 2026-12-02
 
 ### Security
@@ -161,7 +174,8 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 - Docker, Scaleway, provider, privacy, security, Plaud, and ChatGPT/Drive documentation;
 - unit, provider contract, security, and MCP transport tests plus release CI.
 
-[Unreleased]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.4...HEAD
+[Unreleased]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.5...HEAD
+[1.2.5]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.4...v1.2.5
 [1.2.4]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.3...v1.2.4
 [1.2.3]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/fbossiere/open-transcribe-mcp/compare/v1.2.1...v1.2.2
